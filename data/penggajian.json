@@ -1,0 +1,13 @@
+[
+  {
+    "id_karyawan": "IT002",
+    "bulan": 1,
+    "tahun": 2026,
+    "gaji_pokok": 10000000,
+    "tunjangan": 2500000,
+    "jumlah_alpha": 1,
+    "tarif_potongan_alpha": 50000,
+    "total_potongan": 50000,
+    "gaji_bersih": 12450000
+  }
+]
